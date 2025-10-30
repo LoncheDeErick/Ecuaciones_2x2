@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resolutor de Ecuaciones 2x2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Sistema de Ecuaciones 2x2</h1>
+
+    <p>Ingresa los coeficientes de tu sistema:</p>
+
+    <div class="ecuaciones">
+      <div class="fila">
+        <input type="number" id="a1" placeholder="a₁">x +
+        <input type="number" id="b1" placeholder="b₁">y =
+        <input type="number" id="c1" placeholder="c₁">
+      </div>
+      <div class="fila">
+        <input type="number" id="a2" placeholder="a₂">x +
+        <input type="number" id="b2" placeholder="b₂">y =
+        <input type="number" id="c2" placeholder="c₂">
+      </div>
+    </div>
+
+    <div class="botones">
+      <button onclick="resolver()">Resolver</button>
+      <button onclick="limpiar()">Limpiar</button>
+    </div>
+
+    <div id="resultado"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
